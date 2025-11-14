@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website của tôi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 600px;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        p {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        .info {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .emoji { font-size: 3em; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🎉</div>
+        <h1>Chào mừng bạn!</h1>
+        <p>Website của tôi đã hoạt động thành công!</p>
+        <button class="button" onclick="alert('Chúc mừng! Website đã chạy!')">Click vào đây</button>
+        
+        <div class="info">
+            <strong>Thời gian:</strong> <span id="time"></span><br>
+            <strong>Trạng thái:</strong> <span style="color: green;">● Online</span>
+        </div>
+    </div>
+
+    <script>
+        function updateTime() {
+            document.getElementById('time').textContent = new Date().toLocaleString('vi-VN');
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>
+```
+
+**5. Commit file**
+- Kéo xuống dưới cùng
+- Tại ô **"Commit message"**, gõ: `Tạo trang chủ`
+- Click nút **"Commit changes"** (màu xanh)
+
+✅ **Xong! File index.html đã được tạo**
+
+---
+
+## BƯỚC 4: KÍCH HOẠT GITHUB PAGES
+
+### 📝 Thực hiện:
+
+**1. Vào Settings**
+- Nhìn lên thanh menu trên cùng của repository
+- Click tab **"Settings"** (biểu tượng bánh răng)
+
+**2. Tìm mục Pages**
+- Ở menu bên trái, kéo xuống
+- Click **"Pages"**
+
+**3. Cấu hình**
+- Tại phần **"Branch"**:
+  - Dropdown đầu tiên: Chọn **"main"** (hoặc "master")
+  - Dropdown thứ hai: Để **"/ (root)"**
+- Click **"Save"**
+
+**4. Đợi**
+- Chờ khoảng **1-2 phút**
+- Refresh trang (nhấn F5)
+
+**5. Lấy link website**
+- Sau khi refresh, bạn sẽ thấy thông báo màu xanh:
+```
+✅ Your site is live at https://lakshmi117-sd.github.io/...
+```
+- Click vào link đó
+
+---
+
+## BƯỚC 5: XEM WEBSITE
+
+**Nếu thấy website hiển thị:**
+🎉 **THÀNH CÔNG!** Bạn đã tạo website rồi!
+
+**Nếu thấy lỗi 404:**
+- Đợi thêm 2-3 phút
+- Nhấn Ctrl + Shift + R để làm mới
+- Kiểm tra tên file có đúng là `index.html` không
+
+---
+
+## CHIA SẺ WEBSITE
+
+Copy link và gửi cho bạn bè:
+```
+https://lakshmi117-sd.github.io/ten-repository
